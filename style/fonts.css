@@ -1,0 +1,29 @@
+@font-face {
+    font-family:"EB";
+    src: url(../fonts/Assistant-ExtraBold.ttf);
+}
+
+@font-face {
+    font-family:"RB";
+    src: url(../fonts/Roboto-Bold.ttf);
+}
+
+@font-face {
+    font-family:"RL";
+    src: url(../fonts/Roboto-Light.ttf);
+}
+
+@font-face {
+    font-family:"RM";
+    src: url(../fonts/Roboto-Medium.ttf);
+}
+
+@font-face {
+    font-family:"RR";
+    src: url(../fonts/Roboto-Regular.ttf);
+}
+
+@font-face {
+    font-family:"RM";
+    src: url(../fonts/Rubik-Medium.ttf);
+}

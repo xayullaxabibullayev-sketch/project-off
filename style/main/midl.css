@@ -1,0 +1,81 @@
+@import "fonts";
+
+.midl-info{
+    display: flex;
+    align-items: center;
+}
+
+.midl-right__title{
+    font-family: "Arial";
+    font-size: 90px;
+    line-height: 83%;
+    color: #d7d7d7;
+    width: 100%;
+    max-width: 675px;
+}
+
+.midl-right__text{
+    font-family:"Arial";
+    font-size: 14px;
+    line-height: 177%;
+    color: #070508;
+    width: 100%;
+    max-width: 408px;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+.midl-right__span{
+    color: #f79900;
+}
+
+.midl-right__list{
+    display: flex;
+}
+
+.midl-list__btn{
+    font-family:'Arial';
+    font-style: italic;
+    font-size: 14px;
+    line-height: 177%;
+    color: #000;
+}
+
+.midl-list__link{
+    font-family:"Arial";
+    font-size: 12px;
+    line-height: 177%;
+    color: #d7d7d7;
+}
+
+.midl-right__photo{
+    margin-right: 20px;
+}
+
+@media (max-width: 1160px) {
+    .midl-info{
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 762px) {
+    .midl-right__title{
+        font-size: 80px;
+    }
+    .midl-left__photo{
+        width: 100%;
+        max-width: 500px;
+    }
+}
+
+
+@media (max-width: 582px) {
+    .midl-right__title{
+        font-size: 50px;
+    }
+    .midl-right__text{
+        font-size: 12px;
+    }
+}
